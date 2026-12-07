@@ -1,43 +1,38 @@
 
-name: Update Contribution Arcade
+name: Update Contribution Dashboard
 
 on:
   schedule:
-    - cron: "17 */12 * * *"
-
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  generate:
+  update-dashboard:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Generate streak dashboard
+      - name: Generate dashboard
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_streak.py
 
-      - name: Publish SVG
+      - name: Commit updated dashboard
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add output/contribution-streak.svg
-
-          if git diff --cached --quiet; then
-            echo "Dashboard is already up to date."
-          else
-            git commit -m "Update contribution arcade"
+          git diff --cached --quiet || (
+            git commit -m "Update contribution dashboard"
             git push
-          fi
+          )
