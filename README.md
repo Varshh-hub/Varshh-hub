@@ -13,5 +13,5 @@
 />
 
 <br/>
-<h1> Daily contributions by VARSHA</h1>
+*Daily contributions by VARSHA A*
 </div>
