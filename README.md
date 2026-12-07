@@ -1,135 +1,159 @@
  <div align="center">
 
-# `> HELLO, WORLD!` 👋
+# VARSHA A.
+### Machine Learning Engineer · Data Scientist · AI Engineer
 
-### I'm Varsha.
+*I build intelligent systems that turn data into decisions and ideas into applications.*
 
-**Aspiring Data Scientist | Machine Learning Engineer | AI Enthusiast**
+<br/>
 
-*Turning ideas into intelligent solutions, one commit at a time.*
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FFD700?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://varshh-hub.github.io/VARSHA---portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFD700?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/varsha-a-4038ab290/)
-[![GitHub](https://img.shields.io/badge/GITHUB-FFD700?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Varshh-hub)
+<a href="https://varshaa.tech/"><img src="https://img.shields.io/badge/PORTFOLIO-FFD700?style=for-the-badge&logo=googlechrome&logoColor=000000"/></a>
+<a href="https://www.linkedin.com/in/varsha-a-4038ab290/"><img src="https://img.shields.io/badge/LINKEDIN-FFD700?style=for-the-badge&logo=linkedin&logoColor=000000"/></a>
+<a href="https://github.com/Varshh-hub"><img src="https://img.shields.io/badge/GITHUB-FFD700?style=for-the-badge&logo=github&logoColor=000000"/></a>
 
 </div>
 
 ---
 
-## `01 / ABOUT ME`
-
-```python
-class Varsha:
-    def __init__(self):
-        self.role = "Aspiring Data Scientist & ML Engineer"
-        self.languages = ["Python", "SQL"]
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Artificial Intelligence",
-            "Computer Vision",
-            "Natural Language Processing"
-        ]
-        self.current_focus = "Building intelligent applications"
-        self.mindset = "Learn. Build. Experiment. Repeat."
-
-    def say_hello(self):
-        return "Welcome to my GitHub!"
-```
-
-- Building projects that combine AI, ML and real-world applications.
-- Exploring deep learning, computer vision and intelligent automation.
-- Learning by experimenting, developing and solving problems.
-- Always curious about what technology can create next.
-
-## `02 / TECH STACK`
-
 <div align="center">
 
-**LANGUAGES**
-
-![Python](https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=000)
-![SQL](https://img.shields.io/badge/SQL-FFD700?style=flat-square&logo=postgresql&logoColor=000)
-
-**AI / MACHINE LEARNING**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FFD700?style=flat-square&logo=tensorflow&logoColor=000)
-![PyTorch](https://img.shields.io/badge/PyTorch-FFD700?style=flat-square&logo=pytorch&logoColor=000)
-![OpenCV](https://img.shields.io/badge/OpenCV-FFD700?style=flat-square&logo=opencv&logoColor=000)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-FFD700?style=flat-square&logo=scikitlearn&logoColor=000)
-
-**TOOLS & ENVIRONMENT**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-FFD700?style=flat-square&logo=jupyter&logoColor=000)
-![Git](https://img.shields.io/badge/Git-FFD700?style=flat-square&logo=git&logoColor=000)
-![GitHub](https://img.shields.io/badge/GitHub-FFD700?style=flat-square&logo=github&logoColor=000)
-![VS Code](https://img.shields.io/badge/VS_Code-FFD700?style=flat-square&logo=visualstudiocode&logoColor=000)
+### ABOUT ME
 
 </div>
 
-## `03 / FEATURED PROJECTS`
+I'm a **Machine Learning Engineer and Data Scientist** passionate about building intelligent, data-driven systems.
 
-| Project | Description |
-|---|---|
-| **SignBridge AI** | AI-powered sign language recognition, emotion detection and translation. |
-| **INKREALM** | Interactive hand-tracking and air-drawing application. |
-| **Deep Learning Projects** | CNN-based image classification and transfer learning experiments. |
-| **GAN Digit Generation** | Generating handwritten digits using Generative Adversarial Networks. |
-| **Computer Vision Projects** | Real-time object detection and tracking using YOLO. |
+My work revolves around understanding data, developing models, experimenting with neural architectures, and transforming machine learning research into practical applications.
 
-Explore all my projects: [github.com/Varshh-hub](https://github.com/Varshh-hub?tab=repositories)
+I work across:
 
-## `04 / GITHUB CONTRIBUTION STREAK`
+- **Machine Learning & Data Science** — predictive modelling, analytics, recommendation systems and intelligent automation.
+- **Deep Learning** — neural networks, CNNs, transfer learning and generative architectures.
+- **Natural Language Processing** — language understanding, text intelligence and multilingual applications.
+- **Computer Vision** — image processing, visual recognition, detection and tracking.
+- **Generative AI** — generative models, GANs, LLM-based applications and AI-powered systems.
+
+I believe in building things from the ground up, understanding the engineering behind them, and continuously pushing beyond what I've already learned.
 
 <div align="center">
 
-### Consistency is the real achievement.
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Varshh-hub&hide_border=true&background=000000&ring=FFD700&fire=FFD700&currStreakNum=FFD700&sideNums=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&dates=BDBDBD)
+`DATA → INTELLIGENCE → ENGINEERING → IMPACT`
 
 </div>
 
-## `05 / GITHUB ANALYTICS`
+---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Varshh-hub&show_icons=true&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF&icon_color=FFD700)
+## WHAT I'M BUILDING
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Varshh-hub&layout=compact&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF)
+*An evolving collection of end-to-end machine learning and AI projects.*
 
 </div>
 
-## `06 / MY CONTRIBUTION GAME`
+<details open>
+<summary><b>🟡 MACHINE LEARNING — END TO END</b> &nbsp; | &nbsp; <a href="https://github.com/Varshh-hub/ML-END-TO-END">OPEN REPOSITORY ↗</a></summary>
+
+<br/>
+
+A collection of end-to-end machine learning implementations, from data preparation and feature engineering to modelling, evaluation and deployment.
+
+| PROJECT | EXPLORE |
+|:---|:---:|
+| **Customer Churn — Retention Prediction** | [↗](https://github.com/Varshh-hub/ML-END-TO-END/tree/main/1.%20ML%20-%20CUSTOMER%20CHURN%20-%20RETENSION%20PREDICTION) |
+| **Intelligent Resume — Job Matching & Skill Analysis System** | [↗](https://github.com/Varshh-hub/ML-END-TO-END/tree/main/2.%20ML%20-%20INTELLIGENT%20RESUME%20-%20JOB%20MATCHING%20AND%20SKILL%20ANALYSIS%20SYSTEM) |
+| **Smart Mobility — Ride Analytics, Food Delivery Analytics, Recommendation & Forecasting** | [↗](https://github.com/Varshh-hub/ML-END-TO-END/tree/main/3.%20Ml%20-%20SMART%20MOBILITY%20AND%20RIDE%20ANALYTICS%20FOOD%20DELIVERY%20ANALYTICS%20RECOMMENDATION%20AND%20FORECASTING) |
+
+</details>
+
+<details open>
+<summary><b>🟡 DEEP LEARNING — END TO END</b> &nbsp; | &nbsp; <a href="https://github.com/Varshh-hub/DL-END-TO-END">OPEN REPOSITORY ↗</a></summary>
+
+<br/>
+
+Deep learning projects exploring neural architectures, transfer learning, classification and real-world intelligent applications.
+
+| PROJECT | EXPLORE |
+|:---|:---:|
+| **Environmental Audio Classification System** | [↗](https://github.com/Varshh-hub/DL-END-TO-END/tree/main/1.%20DL%20-%20ENVIRONMENTAL%20AUDIO%20CLASSIFICATION%20SYSTEM) |
+| **ECG Heartbeat Classification & Analysis** | [↗](https://github.com/Varshh-hub/DL-END-TO-END/tree/main/2.%20DL%20-%20ECG%20HEARTBEAT%20CLASSIFICATION%20AND%20ANALYSIS) |
+
+</details>
+
+<details open>
+<summary><b>🟡 COMPUTER VISION — END TO END</b></summary>
+
+<br/>
+
+Computer vision projects focused on visual intelligence, image understanding, recognition and real-time processing.
+
+<!-- CV_PROJECTS_START -->
+*Projects in this collection will be populated automatically from the CV repository.*
+<!-- CV_PROJECTS_END -->
+
+</details>
+
+<!-- AUTO_PROJECTS_START -->
+<!-- Additional project directories can be generated here by GitHub Actions. -->
+<!-- AUTO_PROJECTS_END -->
 
 <div align="center">
 
-### EAT. SLEEP. CODE. REPEAT.
+[VIEW ALL REPOSITORIES ↗](https://github.com/Varshh-hub?tab=repositories)
 
-*My contributions have a little arcade adventure of their own.*
+</div>
+
+---
+
+<div align="center">
+
+## CONTRIBUTION STREAK
+
+*Consistency is built one contribution at a time.*
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Varshh-hub&hide_border=true&background=000000&ring=FFD700&fire=FFD700&currStreakNum=FFD700&sideNums=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&dates=BDBDBD" width="100%" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Varshh-hub&bg_color=000000&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## THE CONTRIBUTION ARCADE
+
+*Every commit feeds the next adventure.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph.svg" width="100%">
+  <img src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution animation"/>
 </picture>
 
-*Automatically generated with [Pac-Man Contribution Graph](https://github.com/abozanona/pacman-contribution-graph).*
+<sub>Generated automatically through GitHub Actions · Powered by Pac-Man Contribution Graph</sub>
 
 </div>
 
-## `07 / LET'S CONNECT`
+---
 
 <div align="center">
 
-**Have an interesting idea, project or collaboration in mind?**
+## LET'S CONNECT
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-FFD700?style=for-the-badge&logo=linkedin&logoColor=000)](https://www.linkedin.com/in/varsha-a-4038ab290/)
-[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-FFD700?style=for-the-badge&logo=github&logoColor=000)](https://github.com/Varshh-hub)
+*Interested in AI, machine learning, research, engineering or building something meaningful?*
 
----
+<a href="https://www.linkedin.com/in/varsha-a-4038ab290/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FFD700?style=for-the-badge&logo=linkedin&logoColor=000000"/></a>
+<a href="https://varshaa.tech/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-FFD700?style=for-the-badge&logo=googlechrome&logoColor=000000"/></a>
 
-**`while(alive) { learn(); build(); repeat(); }`**
+<br/>
 
-*Thanks for visiting! ⭐*
+**BUILD. EXPERIMENT. LEARN. REPEAT.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=100&section=footer" width="100%"/>
 
 </div>
