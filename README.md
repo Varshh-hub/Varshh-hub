@@ -1,5 +1,4 @@
-
-<div align="center">
+&#x20;\<div align="center">
 
 # VARSHA A.
 
@@ -7,96 +6,71 @@
 
 *Turning data into intelligence. Building ideas into reality.*
 
-<a href="https://varshaa.tech/">PORTFOLIO ↗</a> ·
-<a href="https://www.linkedin.com/in/varsha-a-4038ab290/">LINKEDIN ↗</a> ·
-<a href="https://github.com/Varshh-hub">GITHUB ↗</a>
+[PORTFOLIO](https://varshaa.tech/) · [LINKEDIN](https://www.linkedin.com/in/varsha-a-4038ab290/) · [GITHUB](https://github.com/Varshh-hub)
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## HELLO, WORLD! I'M VARSHA.
 
-I'm an Artificial Intelligence and Machine Learning graduate, a builder at heart, and someone fascinated by the possibilities of making machines learn, think, and solve real-world problems.
+\<p>I'm an Artificial Intelligence and Machine Learning graduate, Machine Learning Engineer and Data Scientist passionate about building intelligent solutions and exploring the intersection of \<b>Machine Learning, Deep Learning, Natural Language Processing, Computer Vision and Generative AI.\</b> I enjoy developing end-to-end AI applications, experimenting with intelligent architectures and transforming complex problems into practical solutions. With an \<b>8.92 CGPA (89.2%) and 3rd University Rank at Bharathiar University\</b>, I combine academic excellence with hands-on engineering and a constant curiosity to explore what's next in AI. I don't just want to keep up with the future of AI — I want to be part of building it.\</p>
 
-My journey revolves around exploring the intersection of **Machine Learning, Deep Learning, Data Science, Computer Vision, Natural Language Processing, and Generative AI.**
-
-I enjoy going beyond theory — understanding algorithms, experimenting with architectures, and transforming ideas into practical, end-to-end applications.
-
-From predictive models and deep learning systems to computer vision applications and AI-powered solutions, I love the entire process: identifying a problem, exploring possibilities, experimenting, learning, and making things work.
-
-With an **8.92 CGPA (89.2%) and 3rd University Rank at Bharathiar University**, I've built my foundation through academic excellence, hands-on projects, and continuous exploration.
-
-**I don't just want to keep up with the future of AI. I want to be part of building it.**
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## THE MILESTONES
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h1>89.2%</h1>
-<b>ACADEMIC SCORE</b>
-</td>
-<td align="center" width="33%">
-<h1>#3</h1>
-<b>UNIVERSITY RANK</b>
-</td>
-<td align="center" width="33%">
-<h1>2026</h1>
-<b>GRADUATE</b>
-</td>
-</tr>
-</table>
+\<table width="100%" border="1" cellpadding="18" cellspacing="0"> \<tr> \<td align="center" width="33%" bgcolor="#080808"> \<h1>\<font color="#FFD700">89.2%\</font>\</h1> \<b>ACADEMIC SCORE\</b> \<br/> \<sub>B.Sc. Artificial Intelligence & ML\</sub> \</td> \<td align="center" width="33%" bgcolor="#080808"> \<h1>\<font color="#FFD700">#3\</font>\</h1> \<b>UNIVERSITY RANK\</b> \<br/> \<sub>Bharathiar University\</sub> \</td> \<td align="center" width="33%" bgcolor="#080808"> \<h1>\<font color="#FFD700">2026\</font>\</h1> \<b>GRADUATE\</b> \<br/> \<sub>Class of 2026\</sub> \</td> \</tr> \</table>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-## THE CONTRIBUTION COMPASS
+## THE CONTRIBUTION STREAK
 
-*Every commit is a step forward. Every streak marks the journey.*
+*Consistency is the quiet force behind every achievement.*
 
-<img src="https://streak-stats.demolab.com?user=Varshh-hub&hide_border=true&background=080F20&ring=E8C76A&fire=FF9F43&currStreakNum=F8FAFC&sideNums=7DD3FC&currStreakLabel=E8C76A&sideLabels=94A3B8&dates=64748B&stroke=1E293B" width="100%" alt="GitHub Contribution Compass"/>
+\<img src="[https://streak-stats.demolab.com?user=Varshh-hub&hide_border=true&background=000000&ring=FFD700&fire=FFD700&currStreakNum=FFD700&sideNums=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&dates=BDBDBD&stroke=333333](https://streak-stats.demolab.com?user=Varshh-hub\&hide_border=true\&background=000000\&ring=FFD700\&fire=FFD700\&currStreakNum=FFD700\&sideNums=FFD700\&currStreakLabel=FFD700\&sideLabels=FFD700\&dates=BDBDBD\&stroke=333333)" width="100%" alt="GitHub Contribution Streak"/>
 
-<sub>TRACKING CONSISTENCY · BUILDING MOMENTUM · EXPLORING WHAT'S NEXT</sub>
+\<sub>EVERY DAY COUNTS. EVERY COMMIT MATTERS.\</sub>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## THE CONTRIBUTION ARCADE
 
-*Every contribution unlocks another level.*
+*Every commit feeds the next adventure.*
 
-<img src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph.svg" width="100%" alt="GitHub Pac-Man Contribution Animation"/>
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg)">
+\<img src="[https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg)" width="100%" alt="Dark Pac-Man Contribution Animation"/>
+\</picture>
 
-<sub>INSERT COIN. WRITE CODE. LEVEL UP.</sub>
+\<sub>INSERT COIN. WRITE CODE. LEVEL UP.\</sub>
 
-<sub>Automatically generated through GitHub Actions.</sub>
+\<sub>Automatically generated through GitHub Actions.\</sub>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ## LET'S BUILD SOMETHING INTELLIGENT.
 
-<a href="https://varshaa.tech/">EXPLORE MY PORTFOLIO ↗</a> ·
-<a href="https://www.linkedin.com/in/varsha-a-4038ab290/">LET'S CONNECT ↗</a>
+[EXPLORE MY PORTFOLIO ↗](https://varshaa.tech/) · [LET'S CONNECT ↗](https://www.linkedin.com/in/varsha-a-4038ab290/)
 
 **LEARN. BUILD. EXPERIMENT. REPEAT.**
 
-</div>
+\</div>
