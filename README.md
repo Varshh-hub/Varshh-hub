@@ -11,7 +11,7 @@
   width="100%"
   alt="Pac-Man GitHub Contribution Animation"
 />
+Daily contributions by VARSHA A.
 
 <br/>
-*Daily contributions by VARSHA A.*
 </div>
