@@ -1,25 +1,21 @@
- <div align="center">
+---
 
-## THE CONTRIBUTION COMPASS
+<div align="center">
 
-*Every commit is a step forward. Every streak marks the journey.*
+## 🕹️ THE CONTRIBUTION ARCADE
+
+*Every commit feeds the next adventure.*
 
 <img
-  src="./output/contribution-streak.svg"
+  src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/pacman-contribution-graph-dark.svg"
   width="100%"
-  alt="Live Midnight Navy and Gold GitHub Contribution Dashboard"
+  alt="Pac-Man GitHub Contribution Animation"
 />
-
-<sub>TRACKING CONSISTENCY · BUILDING MOMENTUM · EXPLORING WHAT'S NEXT</sub>
 
 <br/>
 
-<sub>
-  <a href="./scripts/generate_streak.py">STREAK ENGINE</a>
-  &nbsp;·&nbsp;
-  <a href="./.github/workflows/contribution-streak.yml">AUTOMATION WORKFLOW</a>
-  &nbsp;·&nbsp;
-  <a href="./output/contribution-streak.svg">LIVE DASHBOARD</a>
-</sub>
+<b>INSERT COIN. WRITE CODE. LEVEL UP.</b>
+
+<sub>POWERED BY GITHUB ACTIONS · UPDATED AUTOMATICALLY</sub>
 
 </div>
