@@ -1,17 +1,16 @@
+ <div align="center">
 
-<div align="center">
+## THE CONTRIBUTION COMPASS
 
-## THE CONTRIBUTION STREAK
-
-*Consistency is the quiet force behind every achievement.*
+*Every commit is a step forward. Every streak marks the journey.*
 
 <img
   src="./output/contribution-streak.svg"
   width="100%"
-  alt="Live Black and Gold GitHub Contribution Dashboard"
+  alt="Live Midnight Navy and Gold GitHub Contribution Dashboard"
 />
 
-<sub>EVERY DAY COUNTS. EVERY COMMIT MATTERS.</sub>
+<sub>TRACKING CONSISTENCY · BUILDING MOMENTUM · EXPLORING WHAT'S NEXT</sub>
 
 <br/>
 
