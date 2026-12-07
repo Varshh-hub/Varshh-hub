@@ -13,5 +13,5 @@
 />
 
 <br/>
-*Daily contributions by VARSHA A*
+*Daily contributions by VARSHA A.*
 </div>
