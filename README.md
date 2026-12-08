@@ -13,10 +13,7 @@
 
 <br/>
 
-<b>INSERT COIN. WRITE CODE. LEVEL UP.</b>
-
-<sub>POWERED BY GITHUB ACTIONS · DAILY CONTRIBUTIONS BY VARSHA A</sub>
-
+Contributed by Varsha A
 </div>
 
 ---
