@@ -1,7 +1,7 @@
 ---
 <div align="center">
 
-## 🕹️ THE CONTRIBUTION ARCADE
+##  THE CONTRIBUTION ARCADE
 
 *Every commit feeds the next adventure.*
 
