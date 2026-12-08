@@ -13,7 +13,7 @@
 
 <br/>
 
-Contributed by Varsha A
+GitHub Contributions by Varsha A
 </div>
 
 ---
