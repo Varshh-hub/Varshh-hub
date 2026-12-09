@@ -15,17 +15,17 @@
 
 <br/>
 
-### THE CONTRIBUTION STREAK
+## THE ARCADE HIGH SCORES
 
 <img
   src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/streak-stats.svg"
   width="100%"
-  alt="Live GitHub Contribution Streak, Longest Streak and Total Contributions"
+  alt="GitHub Contribution Streak and Statistics"
 />
 
 <br/>
 
-<sub>BUILT WITH CONSISTENCY. POWERED BY EVERY COMMIT.</sub>
+<sub>EVERY DAY IS ANOTHER LEVEL. EVERY COMMIT ADDS TO THE SCORE.</sub>
 
 <br/>
 
