@@ -1,8 +1,9 @@
-name: Generate Pac-Man Contribution Animation
+
+name: Generate GitHub Contribution Dashboard
 
 on:
   schedule:
-    - cron: "* * * * *"
+    - cron: "*/5 * * * *"
 
   workflow_dispatch:
 
@@ -15,23 +16,43 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-dashboard
+  cancel-in-progress: true
+
 jobs:
   generate:
-    name: Build Contribution Animation
+    name: Generate Pac-Man and Contribution Stats
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare output directory
+        run: mkdir -p dist
+
+      # PAC-MAN ANIMATION
       - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: Varshh-hub
 
-      - name: Publish animation to output branch
+      # CONTRIBUTION STREAK + TOTAL CONTRIBUTIONS
+      - name: Generate contribution streak and total stats
+        uses: zients/github-readme-streak-stats@v2
+        with:
+          options: "user=Varshh-hub&theme=dark&starting_year=2010&hide_border=true"
+          path: dist/streak-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # PUBLISH ALL GENERATED ASSETS
+      - name: Publish dashboard to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "Update Pac-Man contribution animation"
+          commit_message: "Update GitHub contribution dashboard"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
