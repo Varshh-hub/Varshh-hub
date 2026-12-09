@@ -1,7 +1,9 @@
+
 ---
+
 <div align="center">
 
-##  THE CONTRIBUTION ARCADE
+## THE CONTRIBUTION ARCADE
 
 *Every commit feeds the next adventure.*
 
@@ -13,7 +15,22 @@
 
 <br/>
 
-GitHub Contributions by Varsha A
+### THE CONTRIBUTION STREAK
+
+<img
+  src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/streak-stats.svg"
+  width="100%"
+  alt="Live GitHub Contribution Streak, Longest Streak and Total Contributions"
+/>
+
+<br/>
+
+<sub>BUILT WITH CONSISTENCY. POWERED BY EVERY COMMIT.</sub>
+
+<br/>
+
+**GitHub Contributions by Varsha A**
+
 </div>
 
 ---
