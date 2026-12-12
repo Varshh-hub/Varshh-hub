@@ -12,7 +12,6 @@
   alt="Pac-Man GitHub Contribution Animation"
 />
 
-<br/>
 
 ## THE ARCADE HIGH SCORES
 
@@ -24,7 +23,6 @@
 
 <br/>
 
-<sub>EVERY DAY IS ANOTHER LEVEL. EVERY COMMIT ADDS TO THE SCORE.</sub>
 
 <br/>
 
