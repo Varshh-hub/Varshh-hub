@@ -28,7 +28,7 @@
 
 <br/>
 
-**GitHub Contributions by Varsha A**
+**GitHub Contribution streaks by Varsha A**
 
 </div>
 
