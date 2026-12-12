@@ -13,7 +13,7 @@
 />
 
 
-## THE ARCADE HIGH SCORES
+## CONTRIBUTION COUNT
 
 <img
   src="https://raw.githubusercontent.com/Varshh-hub/Varshh-hub/output/streak-stats.svg"
